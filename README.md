@@ -1,5 +1,11 @@
 # Adithya Hrudai | Portfolio
 
+Live website: https://adithya-hrudai-portfolio.onrender.com
+
+Render dashboard: https://dashboard.render.com/static/srv-dccp0h7lot8c739ove60
+
+Deployed from the main branch of AdithyaHrudai/adithya-portfolio.
+
 A single-page React portfolio built with Vite. It includes three project case studies, the StockSense AI paper, experience, education and contact details.
 
 ## Deploy to Render
